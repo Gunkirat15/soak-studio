@@ -1,0 +1,209 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "text_eizx7V": {
+          "type": "text",
+          "settings": {
+            "text": "Thoughtful body care, built for real routines.",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Explore the Rituals",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_eizx7V",
+        "button"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Soak_Studio_Deck-17_page-0001-2.jpg",
+        "image_overlay_opacity": 30,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "left",
+        "show_text_below": false
+      }
+    },
+    "image_with_text_6cK9Fk": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_xEpQbQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p></p><p></p><p><strong>We take the seriousness of facial skincare<br/>and build it into everyday body rituals<br/>made for real mornings, long days, and quiet nights.</strong></p>",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "text_xEpQbQ"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2026-01-03_at_5.47.43_PM.png",
+        "height": "medium",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "image_behavior": "zoom-in",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-2",
+        "padding_top": 16,
+        "padding_bottom": 16
+      }
+    },
+    "collection_list_BKT44h": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_GDtCgV": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hand-washes"
+          }
+        },
+        "featured_collection_6Pnjzb": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "body-washes"
+          }
+        },
+        "featured_collection_geRNyL": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "body-lotions"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_GDtCgV",
+        "featured_collection_6Pnjzb",
+        "featured_collection_geRNyL"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "<strong>Rituals, by Category</strong>",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "show_view_all": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_yPR8FD": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "hand-creams",
+        "products_to_show": 3,
+        "title": "<strong>Small Rituals, Done Well</strong>",
+        "heading_size": "h1",
+        "description": "<p>A few formulas we reach for most - gentle, effective, and easy to return to.</p>",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-2",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_jPUteK": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_rHMPcf": {
+          "type": "heading",
+          "settings": {
+            "heading": "A shower that slows you down just enough to feel where your body has been holding the day.",
+            "heading_size": "h2"
+          }
+        },
+        "text_LN8nkm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Face-grade ingredients, quiet scents,<br/>and care that fits real life.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_wpNFdh": {
+          "type": "button",
+          "settings": {
+            "button_label": "Discover the Ritual →",
+            "button_link": "shopify://collections",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rHMPcf",
+        "text_LN8nkm",
+        "button_wpNFdh"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Soak_Studio_Deck-8_page-0001.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "image_with_text_6cK9Fk",
+    "collection_list_BKT44h",
+    "featured_collection_yPR8FD",
+    "image_with_text_jPUteK"
+  ]
+}

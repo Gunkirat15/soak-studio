@@ -1,0 +1,215 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_E9fjKi": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iPn7Xz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We started Soak to bring the care and intention of facial skincare<br/>to the parts of the body we live in every day.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iPn7Xz"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_gkQW69": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_HiDeqL": {
+          "type": "heading",
+          "settings": {
+            "heading": "Body care is often treated as an afterthought — rushed, fragranced, and built around trends rather than real needs.",
+            "heading_size": "h2"
+          }
+        },
+        "text_EVqQYx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We wanted something quieter. More considered. Care that fits into real routines without asking for perfection.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HiDeqL",
+        "text_EVqQYx"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2026-01-04_at_2.48.15_PM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_y6jhHe": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_hiLjaj": {
+          "type": "column",
+          "settings": {
+            "title": "Face-grade ingredients",
+            "text": "<p>We use ingredients commonly found in facial skincare — chosen for efficacy, safety, and long-term skin health.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WykXmk": {
+          "type": "column",
+          "settings": {
+            "title": "Modern Indian sensibilities",
+            "text": "<p>Rooted in familiar textures, scents, and rituals — without leaning on clichés or excess.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ywawJk": {
+          "type": "column",
+          "settings": {
+            "title": "Designed for real life",
+            "text": "<p>Simple routines. Thoughtful formulations. No pressure to do more than you can.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_hiLjaj",
+        "column_WykXmk",
+        "column_ywawJk"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "What makes Soak different",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_BPaQzx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_z3Kp4Q": {
+          "type": "heading",
+          "settings": {
+            "heading": "Soak isn’t about transformation. It’s about attention.",
+            "heading_size": "h2"
+          }
+        },
+        "text_6Nh93H": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The few minutes you already have — done with care, consistency, and intention.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_z3Kp4Q",
+        "text_6Nh93H"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_cUmhGD": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_jKqjML": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We make body care for people who want to feel more present in their skin, without turning everyday routines into a performance.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_H7XCjj": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore our rituals →",
+            "button_link": "shopify://collections",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "text_jKqjML",
+        "button_H7XCjj"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2026-01-04_at_2.55.39_PM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_E9fjKi",
+    "image_with_text_gkQW69",
+    "multicolumn_y6jhHe",
+    "rich_text_BPaQzx",
+    "image_with_text_cUmhGD"
+  ]
+}
